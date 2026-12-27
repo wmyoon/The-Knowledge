@@ -1,0 +1,30 @@
+{
+ "id": "./",
+ "name": "Clinical trials quiz",
+ "short_name": "Trials Quiz",
+ "description": "Ten random questions on how medicines are tested, in 3D. Unofficial.",
+ "lang": "en-GB",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#25030f",
+ "theme_color": "#25030f",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
