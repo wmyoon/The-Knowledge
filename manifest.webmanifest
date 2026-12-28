@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "Clinical trials quiz",
- "short_name": "Trials Quiz",
- "description": "Five random questions on how medicines are tested, in 24 languages, in 3D. Unofficial.",
+ "name": "The Knowledge",
+ "short_name": "The Knowledge",
+ "description": "A 3D quiz on EU medicines: seven topics, 24 languages. Unofficial.",
  "lang": "en-GB",
  "start_url": "./",
  "scope": "./",
