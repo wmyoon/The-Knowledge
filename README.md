@@ -2,7 +2,7 @@
 
 A 3D quiz on EU medicines, with a scene that reacts to every answer. Seven topics, five questions a round, in all 24 official EU languages. It installs on an iPhone Home Screen and works offline.
 
-**Play it:** https://wmyoon.github.io/clinical-trials-quiz/
+**Play it:** https://wmyoon.github.io/The-Knowledge/
 
 To install on an iPhone, open the link in Safari, tap Share, then "Add to Home Screen".
 
